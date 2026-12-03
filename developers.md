@@ -135,7 +135,7 @@ wp cobbleandcandle seed --update   # refresh the demo content you already have (
 
 ## Build and release
 
-See [CONTRIBUTING.md](../../CONTRIBUTING.md).
+The build and release steps are in `CONTRIBUTING.md` in the theme’s own repository.
 
 **The theme and the Core plugin update separately.** Freemius updates the theme; the plugin stays as it was until an admin replaces it. Two rules keep that safe:
 
