@@ -2,6 +2,8 @@
 
 **Do I need a page builder?** No. Everything is WordPress blocks and the Site Editor. No Elementor, no ACF.
 
+**Does the theme use AI?** Only if you want it to. `llms.txt`, crawler rules and the read-only assistant tools call no AI service. The staff helpers and the guest chat (Core 1.7.0, WordPress 7.0+) use your own account with an AI provider, which bills you. See [AI helpers, guest chat and assistant requests](ai.md).
+
 **Can guests pay online?** Not in this version. Table and room bookings are requests you confirm; for deposits, send a payment link. For takeaway, link your online-ordering system (Toast, Square, ChowNow) on each location.
 
 **I only have a bar / only a café. Is it too much?** Sections only appear when you have content for them. No rooms means no Rooms page, no Stay button, no “Stay with us”.

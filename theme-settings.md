@@ -1,6 +1,6 @@
 # Theme Settings
 
-Every setting the theme adds lives on one screen: **Settings → Theme Settings**. This page walks through each tab, what its fields do and where the result shows on your site. Screenshots are from Cobble & Candle 1.5.1 on a new site.
+Every setting the theme adds lives on one screen: **Settings → Theme Settings**. This page walks through each tab, what its fields do and where the result shows on your site. Screenshots are from Cobble & Candle 1.5.1 on a new site, except **AI search & assistants**, which is from 1.7.0.
 
 The menu on the left of the screen has three groups:
 
@@ -56,6 +56,20 @@ A location that takes something different has its own list. See [Branding & styl
 | Webhook secret | Signs each message so the receiver can check it came from your site. Made for you when you save an address. Keep it private. |
 
 Details are in [Send requests to another system](webhooks.md). Booking and ordering links are set on each location, not here.
+
+**AI search & assistants**
+
+![Screenshot: the AI search & assistants settings on the Brand tab.](images/theme-settings-ai.webp)
+
+| Field | What it does |
+| --- | --- |
+| llms.txt for AI search | Publishes `/llms.txt`, `/llms-full.txt` and one file each for menus, rooms and events. On by default. |
+| AI crawlers in robots.txt | Welcome search, assistant and training crawlers; welcome search and assistants only; or leave `robots.txt` alone. |
+| Assistant tools | Lets AI assistants look up hours, menus, events, rooms and availability (WordPress 6.9 or newer). On by default. |
+| AI assistants can send requests | Off until you tick it. Table and room requests from connected assistants arrive as pending requests you confirm. WordPress 6.9 or newer. |
+| AI House Concierge | The **Ask the house** guest chat. Shown only when an AI provider is connected, and off until you tick it. Set the most questions answered per day. |
+
+The last two rows need Cobble & Candle Core 1.7.0 or newer. Details: [AI search and assistants](ai-search.md) and [AI helpers, guest chat and assistant requests](ai.md).
 
 **Data & privacy**
 
