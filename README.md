@@ -1,6 +1,6 @@
 # Cobble & Candle documentation
 
-Setup guides, how-tos and support for the **Cobble & Candle** WordPress theme and its **Cobble & Candle Core** plugin. The theme is sold at [matthummel.com](https://matthummel.com/); the source repository is private. These docs are public so anyone can see how the theme works before buying.
+Setup guides, how-tos and support for the **Cobble & Candle** WordPress theme and its **Cobble & Candle Core** plugin. The theme is sold at [matthummel.com](https://matthummel.com/).
 
 ## Owner guide
 
@@ -29,7 +29,3 @@ Plain-language guides for running your site. New here? Start with **[Getting sta
 | [FAQ](faq.md) | Short answers to common questions |
 | [Developers](developers.md) | Hooks, filters, WP-CLI, error tracking |
 | [Support](support.md) | How to get help, what to include, security reports |
-
-## About this repository
-
-Documentation only, no theme code. The guides are also shown inside WordPress, under **Settings → Theme Settings → Support**. To fix a typo or an out-of-date step, open a pull request. For help with your own site, use [Support](support.md); please do not post site details or guest data in a public issue.

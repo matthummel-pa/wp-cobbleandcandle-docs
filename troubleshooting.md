@@ -90,7 +90,6 @@ The same steps fix an upload that runs out of time. WordPress copies the themeâ€
 
 Once the theme is installed, updates are not affected: WordPress downloads them itself, server to server.
 
-**Developers:** to measure a hostâ€™s real limit without uploading anything, run `python3 scripts/probe-upload-limit.py yourdomain.com`. It sends only request headers and reports where the web server starts answering 413.
 
 ## Still stuck?
 
