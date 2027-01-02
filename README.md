@@ -57,6 +57,7 @@ The same guides are inside WordPress at **Settings → Theme Settings → Suppor
 | [Booking, ordering and other services](integrations.md) | Link SevenRooms, Tock, Toast, Square, DoorDash and others, or connect Eventbrite |
 | [Rooms & stays](rooms-and-stays.md) | Add rooms and prices, confirm bookings and sync Airbnb, Booking.com and Vrbo calendars |
 | [Events & private dining](events.md) | Publish events, link tickets, take sign-ups and collect private-dining inquiries |
+| [AI helpers, guest chat and assistant requests](ai.md) | Draft replies and menu details with AI, and switch on the guest chat |
 
 ### Make it look like yours
 
@@ -72,6 +73,7 @@ The same guides are inside WordPress at **Settings → Theme Settings → Suppor
 | Guide | What it helps you do |
 | --- | --- |
 | [SEO](seo.md) | See what Google reads from your site and give it better details |
+| [AI search and assistants](ai-search.md) | Help AI search tools read your hours, menus, rooms and events, and choose which crawlers are welcome |
 | [The Journal (blog)](journal.md) | Share news, recipes, press quotes and diner write-ups |
 | [Newsletter, share buttons and social links](newsletter.md) | Collect sign-ups with Mailchimp, Constant Contact and others, and link your profiles |
 | [Click tracking](tracking.md) | Count ticket clicks, shares and sign-ups in Google Tag Manager |
