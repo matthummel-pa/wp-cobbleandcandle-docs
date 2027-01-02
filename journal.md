@@ -1,5 +1,17 @@
 # The Journal (blog)
 
+**Give guests a reason to come back.** Share new menus, recipes, event write-ups and kind words from the press. The Journal is a full blog with search, categories and sharing built in.
+
+## Publish your first post
+
+1. Go to **Posts → Add New** and write a title and a short **Excerpt**.
+2. Add a **Featured image** and pick a category.
+3. Publish, then check it on your Journal page.
+
+No Journal page yet? See [Setting it up](#setting-it-up).
+
+## What it is for
+
 The Journal is your news and stories page: new menus, people in the kitchen, recipes, event write-ups, press and diner reviews. It uses ordinary WordPress **Posts**, so scheduling, categories, tags, comments, revisions and an RSS feed all work.
 
 ## Writing a post
@@ -41,3 +53,20 @@ Open **Search and sharing (optional)** in a post's sidebar to write your own sea
 ## On the post page
 
 A thin progress bar, a photo with its caption, an **In this post** list of links built from your h2 and h3 headings (shown when there are three or more), share links, a Reserve a table card (turn it off or change its words in the Journal Post block's settings), the author, newer and older posts, and more from the same category.
+
+## Common questions
+
+### How do I feature a post at the top?
+
+Tick **Stick to the top of the blog** in the post's Summary panel.
+
+### Can I show reviews?
+
+Yes. Use the **Press or diner review** panel on a post. Ask a guest before you use their words.
+
+## Next steps
+
+- Collect sign-ups from readers: [Newsletter](newsletter.md)
+- Help posts get found: [SEO](seo.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

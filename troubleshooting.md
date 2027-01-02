@@ -1,5 +1,9 @@
 # Troubleshooting
 
+**Find your problem, follow the fix, get back to service.** Guests' requests are saved under **Messages** even when an email fails, so check there first if one seems lost.
+
+**Jump to:** [Common problems](#start-with-the-status-page) · [Upload fails](#install-when-the-host-refuses-the-upload) · [Features are marked Pro](#features-are-marked-pro) · [Core needs updating](#cobble--candle-core-needs-updating) · [Journal and newsletter](#the-journal-newsletter-and-sharing) · [Error logs](#error-logs)
+
 ## Start with the Status page
 
 **Tools → Cobble & Candle status** checks PHP and WordPress versions, theme and plugin, permalinks, timezone, HTTPS, scheduled jobs, the template cache, error display and failed emails, and shows the last 200 problems. Anything marked **Problem** or **Check** comes with what to do.
@@ -90,6 +94,17 @@ The same steps fix an upload that runs out of time. WordPress copies the theme�
 
 Once the theme is installed, updates are not affected: WordPress downloads them itself, server to server.
 
+## Features are marked Pro
+
+From version 1.12.0, a site with no licence key runs the menu features, header, footer and blog. Everything else is marked **Pro** in Theme Settings until you enter a key.
+
+- **You have a key.** Enter it on the licence screen. It is in your purchase email and in [your account](https://matthummel.com/account/).
+- **The key is refused.** Your plan may already be active on its full number of sites. Free an old one in your account, then try again.
+- **You updated and features went away.** Nothing was deleted. Locations, events, rooms and messages come back when you enter the key.
+
+## Cobble & Candle Core needs updating
+
+The theme is newer than the Core plugin on your site. Click **Update Cobble & Candle Core** in the dashboard notice. It installs the copy bundled with the theme, so there is nothing to download. Then purge your page cache.
 
 ## Still stuck?
 

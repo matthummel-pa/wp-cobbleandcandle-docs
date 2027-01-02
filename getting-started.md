@@ -1,8 +1,19 @@
 # Getting started
 
+**Go from a zip file to a working site, one step at a time.** The setup wizard builds your pages and menus, and a checklist shows what is left before you open.
+
+## The short version
+
+1. Check your host has WordPress 6.9 and PHP 8.3.
+2. Upload the theme, activate it and enter your licence key.
+3. Follow the wizard: brand, look, content, then pages and menus.
+4. Work through [Your first hour](#your-first-hour).
+
+Stuck on the upload? Go to [Install when the host refuses the upload](troubleshooting.md#install-when-the-host-refuses-the-upload).
+
 ## Requirements
 
-- WordPress **6.6+** and PHP **8.3+** (ask your host; most offer 8.3).
+- WordPress **6.9+** and PHP **8.3+** (ask your host; most offer 8.3).
 - “Post name” permalinks and a city timezone (Settings → General). The setup wizard reminds you.
 - An email setup that works. Install [WP Mail SMTP](https://wordpress.org/plugins/wp-mail-smtp/) if your host’s mail is unreliable.
 
@@ -53,8 +64,30 @@ The menu down the left has three groups.
 
 ## Licence and updates
 
-The theme is sold with a licence key. Updates and support come with an active licence; if it expires, the theme and your site keep working, you just stop receiving updates and support. When you first activate the theme, enter the key from your purchase email on the licence screen that appears.
+The theme is sold with a licence key, and the key unlocks every feature. From version 1.12.0, a site with no key runs the menu features, header, footer and blog, and the rest is marked **Pro** (see [Features are marked Pro](troubleshooting.md#features-are-marked-pro)). Updates and support come with an active licence; if it expires, the theme and your site keep working, you just stop receiving updates and support. When you first activate the theme, enter the key from your purchase email on the licence screen that appears.
 
 ## Updating
 
 With an active licence, updates are offered in the usual place (**Dashboard → Updates**, or **Appearance → Themes**). You can also upload the newer `cobbleandcandle.zip` the same way as the first install; WordPress offers **Replace current with uploaded**. Your content is untouched. Purge your page cache afterwards.
+
+## Common questions
+
+### Can I stop halfway through setup?
+
+Yes. Each step saves, and running a step again never duplicates pages or menu links.
+
+### Will setup change pages I already have?
+
+No. It only adds pages and menu links that are missing.
+
+### Can I try it with sample content first?
+
+Yes. Choose **Import the demo** on the **Content** step. Delete what you do not need later.
+
+## Next steps
+
+- Set your hours: [Locations & hours](locations-and-hours.md)
+- Import your menu: [Menus](menus.md)
+- Add your logo and pick a style: [Branding & styles](branding-and-styles.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

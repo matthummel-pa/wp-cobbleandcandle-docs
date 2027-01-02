@@ -1,5 +1,17 @@
 # Newsletter sign-ups
 
+**Turn a one-time diner into a regular.** Collect sign-ups on posts, pages and the table request form, and send them to the email service you already use.
+
+## Connect your list
+
+1. Open **Settings → Theme Settings → Newsletter**.
+2. Choose where sign-ups go and paste the details it asks for.
+3. Save, then sign up with your own email to test it.
+
+Not sure which option to pick? Use the API key for Mailchimp, the form address for most other services, and the pasted form or page link for Constant Contact.
+
+## Where the form appears
+
 **Settings → Theme Settings → Newsletter** adds a subscribe form to every journal post (in the sidebar on a computer, at the end of the post on a phone), to the Journal page, and anywhere you add the **Newsletter Sign-up** block (a page, the home page, the footer). Everything about it is set on that tab.
 
 ## Where sign-ups go
@@ -31,3 +43,21 @@ Change the heading, short text, button, thank-you message, problem message, fiel
 ## Share buttons and social profiles
 
 **Settings → Theme Settings → Social & sharing** lets you choose which share buttons appear on journal posts and events (Facebook, X, WhatsApp, Telegram, Threads, Email, Copy link and the phone's own share button), and whether the network names show beside the icons. The same tab holds the web address of each social profile you use, in 21 networks. Filled ones are linked with their icon in the footer. Icons are drawn in the page itself (Simple Icons, CC0), so nothing extra loads. The logos belong to their brands: use them to link to your own profiles or to share, as each brand's guidelines allow.
+
+## Common questions
+
+### Can I send newsletters from WordPress?
+
+No. The form collects sign-ups. You write and send emails in your email service.
+
+### I do not have an email service yet. Can I still collect sign-ups?
+
+Yes. Choose **Keep the list on this site** and download it as a CSV later.
+
+## Next steps
+
+- Write something worth signing up for: [The Journal](journal.md)
+- Count sign-ups: [Click tracking](tracking.md)
+- Fix a connection: [Troubleshooting](troubleshooting.md#the-journal-newsletter-and-sharing)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

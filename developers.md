@@ -1,6 +1,12 @@
 # Developers
 
-Theme: Sage 11 (Acorn, Blade, Tailwind v4, Vite, Alpine.js), namespace `App`, text domain `cobbleandcandle`. Plugin: **Cobble & Candle Core**, WordPress Coding Standards, prefix `cc_`, text domain `cobbleandcandle-core`.
+**Extend the theme without editing it.** Filters, actions, REST routes and WP-CLI commands cover the common changes, and code in a small plugin of your own survives updates.
+
+**Jump to:** [Content model](#content-model) · [Filters](#filters) · [Actions](#actions) · [REST](#rest) · [WP-CLI](#wp-cli) · [Client IP behind a proxy](#client-ip-behind-a-proxy)
+
+## What it is built with
+
+Theme: Sage 11 (Acorn, Blade, Tailwind v4, Vite; front end on the WordPress Interactivity API), namespace `App`, text domain `cobbleandcandle`. Plugin: **Cobble & Candle Core**, WordPress Coding Standards, prefix `cc_`, text domain `cobbleandcandle-core`.
 
 ## Content model
 
@@ -111,3 +117,10 @@ To fix a typo or an out-of-date step, open a pull request on the documentation r
 
 - `CORE_MIN_VERSION` in `app/admin.php` is the oldest plugin the theme works with. While the active plugin is older, wp-admin shows an update notice whose button installs the copy bundled in the theme. The pack step refuses a zip whose bundled plugin is older than `CORE_MIN_VERSION`.
 - Raise `CORE_MIN_VERSION` and bump `COBBLE_CORE_VERSION` in the plugin together whenever theme code starts to need something a released plugin lacks. Guard any call to a newer plugin function with `function_exists()` as well, so an old plugin degrades instead of failing the page.
+
+## Next steps
+
+- Pass requests to another system: [Webhooks](webhooks.md)
+- Send errors to Sentry or Slack: [Troubleshooting](troubleshooting.md#send-errors-to-sentry-or-slack)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

@@ -1,5 +1,15 @@
 # Branding & styles
 
+**Make the site feel like your dining room.** Add your logo, pick one of four styles, and every page changes to match. Your words, menus and photos stay as they are.
+
+![Screenshot: the same home page in Lampwright, Ember & Arch, Ashlar & Iron and Daylight.](images/four-styles.webp)
+
+## Make it yours
+
+1. Upload your logo under **Settings → Theme Settings → Brand**.
+2. Pick a style on the **Look** tab. Adjust its colours there if you need to.
+3. Link your legal pages and list the payments you take in the footer.
+
 ## Logo and brand
 
 **Settings → Theme Settings → Brand**: upload a logo (SVG or PNG, about 120 px tall), set the brand line (“Dining rooms”, “Tavern & kitchen”) and the year established. Without a logo, the crest uses your first initial and year.
@@ -39,3 +49,21 @@ Your footer shows an icon for each social profile you add under **Settings → T
 ## Photos
 
 Placeholder illustrations show until you add a photo, so nothing looks broken while you gather pictures. Use landscape photos for page headers; the dark overlay keeps text readable.
+
+## Common questions
+
+### Can I change the style later?
+
+Yes, at any time. Switching replaces colour and font changes you made in the Site Editor, and earlier versions stay under **Styles → Revisions**.
+
+### I do not have a logo yet. What shows?
+
+A crest with your first initial and the year you were established.
+
+## Next steps
+
+- Choose your own fonts: [Fonts](fonts.md)
+- Start from a ready-made page: [Patterns](patterns.md)
+- Look up a setting: [Theme Settings](theme-settings.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

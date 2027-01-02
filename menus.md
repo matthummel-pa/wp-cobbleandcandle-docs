@@ -1,5 +1,19 @@
 # Menus
 
+**Guests find a dish they can eat, and you change a price in one place.** They can search, filter by diet, hide dishes by allergen and print the menu. You edit plain forms or a spreadsheet.
+
+![Screenshot: the menu page with the vegetarian filter switched on.](images/menu-filters.webp)
+
+## Get your menu online
+
+1. Go to **Food & drink → Import / export** and download the sample file.
+2. Fill it in with Excel, Numbers or Google Sheets and save it as a CSV.
+3. Upload it, check the preview, then click **Import these dishes**.
+
+Only a few dishes? Add them one at a time under **Food & drink → Add menu item**.
+
+## How menus are organised
+
 A **menu** (Tasting, À la carte, Cellar, Sunday lunch…) has **sections** (To begin, Mains, Puddings…), and each **dish** belongs to one or more menus and sections.
 
 ## Add or edit a dish
@@ -19,7 +33,7 @@ A **menu** (Tasting, À la carte, Cellar, Sunday lunch…) has **sections** (To 
   - **Served at**: limit a dish to some houses (none ticked = every house).
   - **Order in its section**: lower numbers come first; dishes with the same number are listed by name.
 
-In the right-hand column, tick the **Menus** and **Menu sections** the dish belongs to (add new ones there too).
+In the right-hand column, tick the **Menus** and **Menu sections** the dish belongs to (add new ones there too). The **All menu items** list shows each dish's photo and price.
 
 ## Import a whole menu from a spreadsheet
 
@@ -66,6 +80,24 @@ The theme links to your ordering service; it does not take orders itself. Add li
 
 `/wp-json/cobbleandcandle/v1/menus` is a public, read-only JSON feed of your menus: dishes, prices, sizes, dietary tags, allergens, calories, photos and sold-out state, with each menu's served hours and ordering link. Add `?location=chandlers-wharf` to get only what one house serves. It carries what the menu page already shows to anyone, so it needs no login. Ordering apps, digital menu boards, kiosks and search tools can read it. Search engines also get the menu as structured data (diets, prices, calories, and sold-out dishes marked out of stock).
 
-## Adding a dish
+## Common questions
 
-**Food & drink → Add menu item** is a plain form, not the page editor. Type the dish's name, click **Choose photo** to pick or upload its picture (you see it right there; **Remove photo** takes it off), write a short description, then fill in price, diet and allergens. Tick the dish's **Menu** and **Menu section** on the right. The **All menu items** list shows each dish's photo and price.
+### How do I mark a dish as sold out?
+
+Edit the dish and tick **Sold out today**. Untick it when the dish is back.
+
+### Will an import delete my dishes?
+
+No. Nothing is ever deleted. An import adds new dishes and updates matching ones.
+
+### Can guests order from the menu page?
+
+Yes, through your ordering service. Add its link and guests see a button such as “Order on Toast”.
+
+## Next steps
+
+- Add your ordering links: [Booking, ordering and other services](integrations.md)
+- Show menus per house: [Locations & hours](locations-and-hours.md)
+- Put a menu section on your home page: [Blocks](blocks.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

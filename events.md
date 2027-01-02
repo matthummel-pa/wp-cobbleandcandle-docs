@@ -1,5 +1,15 @@
 # Events & private dining
 
+**Give each supper, gig or tasting a page that answers questions and fills seats.** Link your ticket service or take sign-ups on the page. Inquiries for private dining arrive in the same inbox.
+
+![Screenshot: the events page with a featured supper and a list of upcoming dates.](images/events-page.webp)
+
+## Publish your first event
+
+1. Go to **Events → Add event**. Add a title, photo, summary and start time.
+2. Under **Tickets & registration**, paste a ticket link or tick **Take sign-ups on this page**.
+3. Publish. The event joins the Events page and leaves the list once it is over.
+
 ## Events
 
 **Events → Add event.** Events use a plain form, not the block editor, with everything in one place under the title:
@@ -41,7 +51,7 @@ The booking card has **Add to calendar** (Google Calendar, or a file for Apple a
 
 ### Eventbrite and Facebook
 
-The fields match what those services ask for (title, summary, description, date and doors, venue or online, ticket types, organizer, age, refund policy, FAQ). You can copy each across by hand today. The theme does not import from either service, because both need an account and an access key to read an event.
+The fields match what those services ask for (title, summary, description, date and doors, venue or online, ticket types, organizer, age, refund policy, FAQ). You can copy an event across by hand. To bring in upcoming Eventbrite events as drafts, connect your account: see [Connect Eventbrite](integrations.md#connect-eventbrite). Facebook events cannot be imported.
 
 ### Search engines
 
@@ -53,4 +63,28 @@ Buttons on an event page send events to the data layer for Google Tag Manager: `
 
 ## Private dining
 
+![Screenshot: the private dining section, with rooms for groups and an inquiry form.](images/private-dining.webp)
+
 The **Private dining** block (on the home page in the demo) shows your rooms for groups and an inquiry form: date, guest range, occasion, house, message. Inquiries go to the house’s email and are saved under **Messages**.
+
+## Common questions
+
+### Does the page take payment for tickets?
+
+No. Link a ticket service to sell tickets. Sign-ups on your own page are requests, and nothing is charged.
+
+### How do I cancel or postpone an event?
+
+Change its **status** under **When & where**. The page says so at the top and the booking button goes away.
+
+### Do sign-ups stop when the event is full?
+
+Yes, if you set **Seats**. It counts guests who signed up on your page, not tickets sold on another site.
+
+## Next steps
+
+- Import from Eventbrite: [Connect Eventbrite](integrations.md#connect-eventbrite)
+- Write it up afterwards: [The Journal](journal.md)
+- Count ticket clicks: [Click tracking](tracking.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

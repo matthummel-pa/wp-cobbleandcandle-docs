@@ -1,6 +1,16 @@
 # Booking, ordering and other services
 
-Cobble & Candle works with the booking, ordering and room services most restaurants, taverns and inns already pay for. You do not need an API key or a partner account. You paste the link each service gives you, and the theme names the button after the service, shows the booking page in a frame when the service allows it, and sends guests to the service's own page when it does not.
+**Keep the services you already pay for.** Paste a link and the theme names the button after the service, such as “Order on Toast” or “Book via SevenRooms”. No API key or partner account is needed.
+
+## Add a service
+
+1. Copy the booking or ordering link from your service.
+2. Edit the location (**Locations → the house**) and open **Reservations & ordering**.
+3. Paste the link in the matching field, save, and test the button on your site.
+
+## How it works
+
+Cobble & Candle works with the booking, ordering and room services most restaurants, taverns and inns already pay for. The theme shows the booking page in a frame when the service allows it, and sends guests to the service's own page when it does not.
 
 ## Where you set it up
 
@@ -68,3 +78,21 @@ The connection is read-only: the site never creates or edits anything in Eventbr
 - `cobble_providers` filter: add, remove or rename a service. Each has a label, its kinds and the hosts that identify it.
 - `cobble_reservation_requested` action: send native table requests to a CRM or booking system. To pass requests on without code, use a [webhook](webhooks.md).
 - `cobble_provider_for_url( $url )` returns the service for a link. `cobble_order_links( $location_id )` returns a house's ordering links.
+
+## Common questions
+
+### My service is not on the list. Will it work?
+
+Yes. It works as a plain link, and the button uses general wording or the text you type.
+
+### Why do guests leave my site to book?
+
+Some services do not allow their page to be shown inside another site. The theme shows a clear button instead.
+
+## Next steps
+
+- Choose how each house takes bookings: [Reservations](reservations.md)
+- Give one menu its own ordering link: [Menus](menus.md#menu-details)
+- Sync room calendars: [Rooms & stays](rooms-and-stays.md#sync-with-airbnb-bookingcom-and-vrbo)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

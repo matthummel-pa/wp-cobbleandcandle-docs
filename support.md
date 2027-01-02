@@ -1,10 +1,16 @@
 # Support
 
-Cobble & Candle is a WordPress block theme for restaurants, taverns and inns, with a companion plugin (**Cobble & Candle Core**) that holds your locations, menus, events, rooms, bookings and messages.
+**Most problems take a few minutes to fix, and the Status page usually names the cause.** Start there. If that does not do it, send a ticket.
 
 ## Get answers fast
 
-Most questions are answered in the [guides](README.md). The [FAQ](faq.md) and [Troubleshooting](troubleshooting.md) cover the common ones. The same guides are inside WordPress at **Settings → Theme Settings → Support**.
+| You need | Go to |
+| --- | --- |
+| A health check of your site | **Tools → Cobble & Candle status** in WordPress |
+| A fix for something broken | [Troubleshooting](troubleshooting.md) |
+| A short answer | [FAQ](faq.md) |
+| Step-by-step help with one feature | [All guides](README.md#all-guides), also at **Settings → Theme Settings → Support** |
+| A person | [Contact support](#contact-support) |
 
 ## Where things are
 
@@ -31,7 +37,9 @@ You can also email **hello@matthummel.com** directly and include:
 
 Please do not send guest names, emails, phone numbers or passwords.
 
-Purchases, licences and refunds go through the store where you bought the theme. An active licence includes updates and support; if it expires, the theme keeps working.
+## Orders, licences and refunds
+
+An active licence includes updates and support. To find an invoice, a download or your licence key, open [your account](https://matthummel.com/account/) and sign in with the email you used at checkout. See the [licence details](https://matthummel.com/license/) and the [refund policy](https://matthummel.com/refunds/).
 
 ## Security
 

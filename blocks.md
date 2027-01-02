@@ -1,5 +1,15 @@
 # Blocks
 
+**Build a page from parts made for hospitality.** Each block already knows your hours, dishes, events and rooms, so you change the details once and every page follows.
+
+## Add a block
+
+1. Open a page in the editor and click **+**.
+2. Look under **Cobble & Candle**, or search for a name such as *Menu* or *Rooms*.
+3. Use the sidebar to change its settings.
+
+## What comes with the theme
+
 The theme comes with ready-made blocks for the parts of a restaurant, tavern or inn site: hero, menu, hours, locations, events, rooms, gallery, reviews and more. You add them in the page editor with the **+** button, like any block.
 
 ## Choose which blocks you see
@@ -25,3 +35,20 @@ A few blocks are not listed because they only work inside templates and never ap
 ## Where each block gets its content
 
 Most blocks read your locations, menus, events and rooms, so you edit that content under their own menus rather than inside the block. See [Locations & hours](locations-and-hours.md), [Menus](menus.md), [Events & private dining](events.md) and [Rooms & stays](rooms-and-stays.md).
+
+## Common questions
+
+### I hid a block. Did it disappear from my site?
+
+No. Hiding only removes it from the picker. Blocks already on a page keep working.
+
+### Why is a block empty?
+
+Most blocks show your saved content. Add a location, dish, event or room first.
+
+## Next steps
+
+- Insert a whole page layout: [Patterns](patterns.md)
+- Add the content blocks show: [Menus](menus.md), [Events](events.md) and [Rooms](rooms-and-stays.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

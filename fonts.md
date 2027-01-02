@@ -1,5 +1,15 @@
 # Fonts
 
+**Use the fonts from your menus and signs on your site too.** Pick from the Google Fonts library. Your site keeps its own copy, so visitors never contact Google.
+
+## Change your fonts
+
+1. Open **Settings → Theme Settings → Fonts** and search for a font.
+2. Tick the styles you need and choose **Add this font**.
+3. Choose where to use it, then **Save fonts**.
+
+## What changes
+
 Open **Settings → Theme Settings → Fonts** to use fonts from the [Google Fonts](https://fonts.google.com/) library for your headings and your text. Each style of the theme comes with its own fonts. Anything you choose here replaces them everywhere on your site and in the page editor.
 
 ## Your visitors never contact Google
@@ -40,3 +50,20 @@ Under **Fonts on your site**, choose **Remove** next to a font. Its files are de
 - If a font cannot load, visitors see a similar standard font for a moment, so the page stays readable.
 - Italic text is only slanted when the font has an italic style. A heading font with no italic added shows upright letters wherever the theme would have used italics.
 - The fonts are open-licensed, and the list is the one WordPress's own Site Editor offers.
+
+## Common questions
+
+### Can I go back to the original fonts?
+
+Yes. Choose **Go back to the theme's fonts**.
+
+### How many fonts should I use?
+
+One for headings and one for text is plenty. Every extra font makes pages heavier.
+
+## Next steps
+
+- Match your colours: [Branding & styles](branding-and-styles.md)
+- Look up every field: [Theme Settings](theme-settings.md#fonts)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.
