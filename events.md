@@ -6,9 +6,11 @@
 
 ## Publish your first event
 
-1. Go to **Events → Add event**. Add a title, photo, summary and start time.
-2. Under **Tickets & registration**, paste a ticket link or tick **Take sign-ups on this page**.
-3. Publish. The event joins the Events page and leaves the list once it is over.
+1. Go to **Events → Add event**.
+2. Add a title, a **Photo**, a **Summary** and the start time.
+3. Open **Tickets & registration**.
+4. Paste a link in **Tickets or registration link**, or tick **Take sign-ups on this page**.
+5. Publish. The event joins the Events page and leaves the list once it is over.
 
 ## Events
 

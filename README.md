@@ -19,9 +19,9 @@ Still deciding? [Try the live demo](https://cobbleandcandle.matthummel.com/) or 
 
 ## Set up in three steps
 
-1. **Install.** Upload the theme and enter your licence key. The Cobble & Candle Core plugin installs itself.
-2. **Follow the setup wizard.** Add your name, pick a style, import the demo or your first location, and create your pages.
-3. **Make it yours.** Add your hours, import your menu from a spreadsheet and send yourself a test request.
+1. **Install.** Upload the theme under **Appearance → Themes → Add New → Upload Theme**, then activate it. The Cobble & Candle Core plugin installs itself.
+2. **Follow the setup wizard.** Enter your licence key, then go through **Brand**, **Look**, **Content** and **Pages & menus**.
+3. **Make it yours.** Add your hours under **Locations** and your dishes under **Food & drink → Import / export**.
 
 You need WordPress 6.9 or newer and PHP 8.3 or newer. **[Start the setup guide](getting-started.md)**
 

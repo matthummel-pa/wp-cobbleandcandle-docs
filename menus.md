@@ -6,9 +6,14 @@
 
 ## Get your menu online
 
-1. Go to **Food & drink → Import / export** and download the sample file.
-2. Fill it in with Excel, Numbers or Google Sheets and save it as a CSV.
-3. Upload it, check the preview, then click **Import these dishes**.
+1. Go to **Food & drink → Import / export**.
+2. Click **Download a sample file**.
+3. Fill it in with Excel, Numbers or Google Sheets.
+4. Save it as a CSV.
+5. Upload it and check the preview.
+6. Click **Import these dishes**.
+
+### Adding a dish
 
 Only a few dishes? Add them one at a time under **Food & drink → Add menu item**.
 

@@ -98,7 +98,7 @@ Once the theme is installed, updates are not affected: WordPress downloads them 
 
 From version 1.12.0, a site with no licence key runs the menu features, header, footer and blog. Everything else is marked **Pro** in Theme Settings until you enter a key.
 
-- **You have a key.** Enter it on the licence screen. It is in your purchase email and in [your account](https://matthummel.com/account/).
+- **You have a key.** Enter it on the licence screen that appears when you activate the theme. The key is in your purchase email and in [your account](https://matthummel.com/account/). If you cannot find that screen, [contact support](support.md#contact-support).
 - **The key is refused.** Your plan may already be active on its full number of sites. Free an old one in your account, then try again.
 - **You updated and features went away.** Nothing was deleted. Locations, events, rooms and messages come back when you enter the key.
 

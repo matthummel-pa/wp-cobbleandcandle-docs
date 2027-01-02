@@ -7,9 +7,12 @@
 ## Start taking requests
 
 1. Edit the location and open **Reservations & ordering**.
-2. Pick how guests book, and paste your booking link if you use a service.
-3. Set the **bookings email** under **Address & contact**.
-4. Send a test request from your phone, then look for it under **Messages**.
+2. Pick how guests book under **How guests book**.
+3. Paste your **Booking page link**, if you use a service.
+4. Set the **bookings email** under **Address & contact**.
+5. Save the location.
+6. Send a test request from your phone.
+7. Look for it under **Messages**.
 
 ## Ways to book
 

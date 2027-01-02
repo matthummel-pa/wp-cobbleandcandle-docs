@@ -6,7 +6,8 @@
 
 1. Open a page in the editor and click **+**.
 2. Look under **Cobble & Candle**, or search for a name such as *Menu* or *Rooms*.
-3. Use the sidebar to change its settings.
+3. Click the block to add it to the page.
+4. Change its settings in the sidebar.
 
 ## What comes with the theme
 

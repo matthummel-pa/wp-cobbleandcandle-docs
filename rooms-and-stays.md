@@ -6,10 +6,12 @@
 
 ## Open your first room
 
-1. Go to **Rooms & stays → Add room**. Add a photo, a summary and the nightly price.
-2. Set the minimum nights, maximum guests and how many rooms of this kind you have.
-3. Paste your Airbnb, Booking.com or Vrbo calendar links under **Calendar sync**.
-4. Publish, then send yourself a test request.
+1. Go to **Rooms & stays → Add room**.
+2. Add a **Photo**, a **Summary** and a **Description**.
+3. Set the price, minimum nights and number of rooms under **Rates & capacity**.
+4. Paste your Airbnb, Booking.com or Vrbo links under **Calendar sync**.
+5. Publish.
+6. Send yourself a test request.
 
 ## Where rooms appear
 

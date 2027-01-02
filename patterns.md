@@ -6,7 +6,8 @@
 
 1. Open the page in the editor.
 2. Choose **Add block (+) → Patterns → Cobble & Candle**.
-3. Click a pattern to insert it, then edit the text and images.
+3. Click a pattern to insert it.
+4. Replace the sample text and images.
 
 ## Good to know
 
@@ -58,7 +59,7 @@ The **Rooms** archive already shows what a stay includes, a policies table and t
 
 ### Can I undo a pattern?
 
-Yes. Use **Undo** in the editor, or select the section and delete it.
+Yes. Use **Undo** in the editor, or select the section and delete it. The hero and rooms sections of **Home — Bed & Breakfast** are locked, so you can edit them but not remove them.
 
 ### Will a theme update change my pages?
 

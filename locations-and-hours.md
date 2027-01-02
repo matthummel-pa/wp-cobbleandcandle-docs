@@ -6,10 +6,13 @@
 
 ## Set up your first location
 
-1. Go to **Locations → Add location** and name the house.
-2. Fill in **Address & contact** and **Opening hours** in the right-hand panel.
-3. Choose how guests book under **Reservations & ordering**, then publish.
-4. Check the header on your site. It should show the right status for the time now.
+1. Go to **Locations → Add location**.
+2. Type the name of the house.
+3. Fill in **Address & contact** in the right-hand panel.
+4. Fill in **Opening hours**.
+5. Choose how guests book under **Reservations & ordering**.
+6. Publish.
+7. Check the header on your site. It should show the right status for the time now.
 
 ## How it works
 

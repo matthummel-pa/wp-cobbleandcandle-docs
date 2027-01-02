@@ -6,7 +6,9 @@
 
 1. Copy the booking or ordering link from your service.
 2. Edit the location (**Locations → the house**) and open **Reservations & ordering**.
-3. Paste the link in the matching field, save, and test the button on your site.
+3. Paste the link in the matching field.
+4. Save the location.
+5. Test the button on your site.
 
 ## How it works
 

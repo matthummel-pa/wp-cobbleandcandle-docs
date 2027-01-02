@@ -1,12 +1,14 @@
 # Newsletter sign-ups
 
-**Turn a one-time diner into a regular.** Collect sign-ups on posts, pages and the table request form, and send them to the email service you already use.
+**Turn a one-time diner into a regular.** Collect sign-ups on posts and pages, and send them to the email service you already use. Table requests can add guests too, with [Mailchimp or an on-site list](#sign-ups-from-the-reservation-form).
 
 ## Connect your list
 
 1. Open **Settings → Theme Settings → Newsletter**.
-2. Choose where sign-ups go and paste the details it asks for.
-3. Save, then sign up with your own email to test it.
+2. Choose where sign-ups go.
+3. Fill in the details for that choice, listed under [Where sign-ups go](#where-sign-ups-go).
+4. Save.
+5. Sign up with your own email to test it.
 
 Not sure which option to pick? Use the API key for Mailchimp, the form address for most other services, and the pasted form or page link for Constant Contact.
 

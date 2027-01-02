@@ -5,9 +5,11 @@
 ## The short version
 
 1. Check your host has WordPress 6.9 and PHP 8.3.
-2. Upload the theme, activate it and enter your licence key.
-3. Follow the wizard: brand, look, content, then pages and menus.
-4. Work through [Your first hour](#your-first-hour).
+2. Upload the theme.
+3. Activate it.
+4. Enter your licence key.
+5. Follow the wizard: brand, look, content, then pages and menus.
+6. Work through [Your first hour](#your-first-hour).
 
 Stuck on the upload? Go to [Install when the host refuses the upload](troubleshooting.md#install-when-the-host-refuses-the-upload).
 

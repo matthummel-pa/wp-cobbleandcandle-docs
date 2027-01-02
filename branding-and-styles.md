@@ -7,8 +7,10 @@
 ## Make it yours
 
 1. Upload your logo under **Settings → Theme Settings → Brand**.
-2. Pick a style on the **Look** tab. Adjust its colours there if you need to.
-3. Link your legal pages and list the payments you take in the footer.
+2. Pick a style under **Settings → Theme Settings → Look**.
+3. Adjust that style in its **Colours** panel, if you need to.
+4. Add your legal pages under **Appearance → Menus → Legal Links**.
+5. Tick the payments you take under **Settings → Theme Settings → Brand → Payments**.
 
 ## Logo and brand
 
@@ -54,11 +56,11 @@ Placeholder illustrations show until you add a photo, so nothing looks broken wh
 
 ### Can I change the style later?
 
-Yes, at any time. Switching replaces colour and font changes you made in the Site Editor, and earlier versions stay under **Styles → Revisions**.
+Yes, at any time. Switching replaces colour and font changes you made in the Site Editor, and earlier versions stay under **Appearance → Editor → Styles → Revisions**.
 
 ### I do not have a logo yet. What shows?
 
-A crest with your first initial and the year you were established.
+A crest with your first initial, plus the year you were established if you filled it in.
 
 ## Next steps
 

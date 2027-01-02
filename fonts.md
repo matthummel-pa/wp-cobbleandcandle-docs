@@ -4,9 +4,12 @@
 
 ## Change your fonts
 
-1. Open **Settings → Theme Settings → Fonts** and search for a font.
-2. Tick the styles you need and choose **Add this font**.
-3. Choose where to use it, then **Save fonts**.
+1. Open **Settings → Theme Settings → Fonts**.
+2. Type a font name under **Add a font from Google Fonts** and choose **Search**.
+3. Tick the styles you need.
+4. Choose **Add this font**.
+5. Pick **Headings** and **Text** under **Where to use your fonts**.
+6. Choose **Save fonts**.
 
 ## What changes
 

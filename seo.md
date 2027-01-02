@@ -4,8 +4,8 @@
 
 ## Do these first
 
-1. Fill in your cuisine, price range and one-line description under **Settings → Theme Settings → Brand**.
-2. Check every location has an address, phone number and current hours.
+1. Fill in the **One-line description**, cuisine and price range under **Settings → Theme Settings → Brand**.
+2. Open each location under **Locations** and check **Address & contact** and **Opening hours**.
 3. Test your home page in Google's [Rich Results Test](https://search.google.com/test/rich-results).
 
 ## What search engines get

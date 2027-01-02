@@ -4,9 +4,12 @@
 
 ## Publish your first post
 
-1. Go to **Posts → Add New** and write a title and a short **Excerpt**.
-2. Add a **Featured image** and pick a category.
-3. Publish, then check it on your Journal page.
+1. Go to **Posts → Add New** and write a title.
+2. Write the post in the editor.
+3. Add a short **Excerpt**.
+4. Add a **Featured image**.
+5. Pick a category.
+6. Publish, then check it on your Journal page.
 
 No Journal page yet? See [Setting it up](#setting-it-up).
 
