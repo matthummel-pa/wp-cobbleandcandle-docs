@@ -1,31 +1,90 @@
 # FAQ
 
-**Do I need a page builder?** No. Everything is WordPress blocks and the Site Editor. No Elementor, no ACF.
+**Short answers before you buy and while you run your site.** Something broken? Go to [Troubleshooting](troubleshooting.md).
 
-**Can guests pay online?** Not in this version. Table and room bookings are requests you confirm; for deposits, send a payment link. For takeaway, link your online-ordering system (Toast, Square, ChowNow) on each location.
+## Before you buy
 
-**I only have a bar / only a café. Is it too much?** Sections only appear when you have content for them. No rooms means no Rooms page, no Stay button, no “Stay with us”.
+### What do I need to run it?
 
-**Several restaurants?** Yes. Add each as a location. Guests choose a house in the header and hours, menus, phone and booking follow.
+WordPress 6.9 or newer and PHP 8.3 or newer. Ask your host if you are not sure which PHP version you have.
 
-**Will my content survive a theme change?** Yes. Locations, menus, events, rooms and bookings live in the Cobble & Candle Core plugin and the database.
+### Do I need a page builder?
 
-**Does it work with Yoast or Rank Math?** Yes. Restaurant, menu, event and room data join their schema graph.
+No. Everything is WordPress blocks and the Site Editor. No Elementor, no ACF.
 
-**Translations and right-to-left?** Every string is translatable (`.pot` files included, WPML/Polylang compatible) and right-to-left languages are supported.
+### I only have a bar or a café. Is it too much?
 
-**Is it accessible?** It’s built and tested for WCAG 2.2 AA (keyboard, screen readers, contrast, 44 px targets, reduced motion). Your own photos, PDFs and colour changes matter too, so no theme can promise legal compliance by itself.
+No. Sections only appear when you have content for them. No rooms means no Rooms page, no Stay button and no “Stay with us”.
 
-**Which caching plugins work?** LiteSpeed Cache, WP Rocket and host caches. “Open now”, the chosen location and form tokens are handled so cached pages stay correct.
+### Can I use it for several restaurants?
 
-**How do I get updates?** Upload the newer theme zip (WordPress offers to replace the current one). See [Getting started](getting-started.md#updating).
+Yes. Add each one as a location. Guests choose a house in the header, and hours, menus, phone and booking follow. See [Locations & hours](locations-and-hours.md).
 
-**Can an agency use it for clients?** Yes. Theme and plugin are GPL; see your store licence for support terms.
+### Can guests pay online?
 
-**Can I have a blog?** Yes. The Journal is a full blog with categories, a featured post, search, press quotes and diner write-ups, reading time, share buttons and a newsletter form. See [The Journal](journal.md).
+Not in this version. Table and room bookings are requests you confirm. For deposits, send a payment link. For takeaway, link your online-ordering system (Toast, Square, ChowNow) on each location.
 
-**Which email services does the newsletter form work with?** Mailchimp directly with an API key; Brevo, MailerLite, Kit, Buttondown and most others through their form address; Constant Contact through its pasted form code or a link to its sign-up page; or keep the list on your site and download it. See [Newsletter, share buttons and social links](newsletter.md).
+### Is it accessible?
 
-**Why does a dish, event or room not open in the block editor?** On purpose: those open as a plain form with every detail in one place. Developers can switch it back with the `cobble_classic_form_types` filter.
+It is built and tested for WCAG 2.2 AA: keyboard, screen readers, contrast, 44 px targets and reduced motion. Your own photos, PDFs and colour changes matter too, so no theme can promise legal compliance by itself.
 
-**Which social icons are used, and do they slow the site?** Simple Icons (CC0, public domain), drawn inline in the page: no icon font and no extra request. Pick your share buttons and profiles under Theme Settings → Social & sharing.
+### Does it support other languages?
+
+Yes. Every string is translatable (`.pot` files included, WPML and Polylang compatible), and right-to-left languages are supported.
+
+### Can an agency use it for clients?
+
+Yes. The theme and plugin are GPL. See your store licence for how many sites it covers and the support terms.
+
+### Where can I see it or buy it?
+
+[Try the live demo](https://cobbleandcandle.matthummel.com/), then [see plans and pricing](https://matthummel.com/wordpress/restaurants/cobble-candle/#pricing).
+
+## Licence and updates
+
+### What does my licence key do?
+
+It unlocks every feature, and brings updates and support while it is active. From version 1.12.0, a site with no key runs the menu features, header, footer and blog, and everything else is marked **Pro**. Nothing you saved is deleted. It comes back when you enter a key.
+
+### How do I get updates?
+
+With an active licence, updates appear under **Dashboard → Updates**. You can also upload the newer theme zip. See [Updating](getting-started.md#updating).
+
+### Will my content survive a theme change?
+
+Yes. Locations, menus, events, rooms and bookings live in the Cobble & Candle Core plugin and the database.
+
+## Running your site
+
+### Does it work with Yoast or Rank Math?
+
+Yes. Restaurant, menu, event and room data join their schema graph. See [SEO](seo.md).
+
+### Which caching plugins work?
+
+LiteSpeed Cache, WP Rocket and host caches. “Open now”, the chosen location and form tokens are handled so cached pages stay correct.
+
+### Can I have a blog?
+
+Yes. The Journal has categories, a featured post, search, press quotes and diner write-ups, reading time, share buttons and a newsletter form. See [The Journal](journal.md).
+
+### Which email services does the newsletter form work with?
+
+- **Mailchimp:** directly, with an API key.
+- **Brevo, MailerLite, Kit, Buttondown and most others:** through their form address.
+- **Constant Contact:** through its pasted form code or a link to its sign-up page.
+- **None:** keep the list on your site and download it.
+
+See [Newsletter, share buttons and social links](newsletter.md).
+
+### Why does a dish, event or room not open in the block editor?
+
+On purpose. They open as a plain form with every detail in one place. Developers can switch this back with the `cobble_classic_form_types` filter.
+
+### Do the social icons slow the site down?
+
+They add no extra requests. The icons (Simple Icons, CC0) are drawn in the page itself, with no icon font. Choose yours under **Theme Settings → Social & sharing**.
+
+## Still have a question?
+
+[Get help](support.md) from inside WordPress or by email.

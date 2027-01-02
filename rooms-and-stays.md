@@ -1,5 +1,20 @@
 # Rooms & stays
 
+**Guests see your free nights and the full price, then send you a request.** You confirm it from the dashboard. Calendars sync with Airbnb, Booking.com and Vrbo, so a night booked there shows as taken here.
+
+![Screenshot: a room page with photos, the nightly price and a booking calendar.](images/room-page.webp)
+
+## Open your first room
+
+1. Go to **Rooms & stays → Add room**.
+2. Add a **Photo**, a **Summary** and a **Description**.
+3. Set the price, minimum nights and number of rooms under **Rates & capacity**.
+4. Paste your Airbnb, Booking.com or Vrbo links under **Calendar sync**.
+5. Publish.
+6. Send yourself a test request.
+
+## Where rooms appear
+
 Turn on rooms by adding one under **Rooms & stays → Add room**. The *Rooms* page, the home-page **Stay with us** section and the mobile **Stay** button appear automatically when you have rooms.
 
 ## A room
@@ -39,3 +54,25 @@ No card is taken. Ask for a deposit by phone or a payment link if you need one.
 ## Prices on Google
 
 Room pages tell search engines the room, occupancy, bed and nightly price (HotelRoom + Offer).
+
+## Common questions
+
+### Can I charge a deposit?
+
+Not through the theme. Take it by phone or send a payment link.
+
+### How fast do calendars sync?
+
+Your site checks each platform every hour. Each platform decides how often it reads your calendar.
+
+### I have three identical rooms. Do I add three?
+
+No. Add one and set **how many rooms of this kind** to 3.
+
+## Next steps
+
+- Add policies, an area guide and FAQs: [Patterns](patterns.md#sections-for-inns-and-bbs)
+- Offer dinner with the stay: [Reservations](reservations.md)
+- Link a hotel booking service: [Booking, ordering and other services](integrations.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

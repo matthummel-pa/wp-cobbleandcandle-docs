@@ -1,6 +1,16 @@
 # SEO
 
-Cobble & Candle tells search engines exactly what you are, without extra plugins:
+**Help people find your hours, menu and rooms in search.** The theme labels them in a format search engines read, with no extra plugin. It also works alongside Yoast SEO and Rank Math.
+
+## Do these first
+
+1. Fill in the **One-line description**, cuisine and price range under **Settings → Theme Settings → Brand**.
+2. Open each location under **Locations** and check **Address & contact** and **Opening hours**.
+3. Test your home page in Google's [Rich Results Test](https://search.google.com/test/rich-results).
+
+## What search engines get
+
+Each page carries its own details:
 
 | Page | What Google gets |
 | --- | --- |
@@ -20,3 +30,21 @@ With **Yoast SEO** or **Rank Math** active, these pieces join their graph instea
 - Keep holiday hours up to date: Google shows them in your listing.
 - Write a short **search title** and **description** for each journal post (the *Search and sharing* panel in the post editor), and use clear headings: see [The Journal](journal.md#search-engines-and-sharing).
 - Claim your **Google Business Profile** and link it under Settings → Theme Settings → Social & sharing.
+
+## Common questions
+
+### Will this get me to the top of Google?
+
+No theme can promise a ranking. It gives search engines clear, correct details to work with.
+
+### Do I still need an SEO plugin?
+
+No. Use one if you want more control, and the theme will not print the same data twice.
+
+## Next steps
+
+- Keep holiday hours right: [Locations & hours](locations-and-hours.md)
+- Write posts people search for: [The Journal](journal.md)
+- Count what visitors click: [Click tracking](tracking.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

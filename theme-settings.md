@@ -1,5 +1,11 @@
 # Theme Settings
 
+**Find any setting, and see what it changes on your site.** Each tab below has a screenshot and a field-by-field list.
+
+**Jump to:** [Brand](#brand) · [Look](#look) · [Fonts](#fonts) · [Content](#content) · [Pages & menus](#pages--menus) · [Checklist](#checklist) · [Blocks](#blocks) · [Connect services](#connect-services) · [Newsletter](#newsletter) · [Social & sharing](#social--sharing) · [Support](#support)
+
+## Where to find it
+
 Every setting the theme adds lives on one screen: **Settings → Theme Settings**. This page walks through each tab, what its fields do and where the result shows on your site. Screenshots are from Cobble & Candle 1.5.1 on a new site.
 
 The menu on the left of the screen has three groups:
@@ -179,3 +185,10 @@ Step-by-step setup for each service is in [Newsletter, share buttons and social 
 The Support tab shows these guides inside WordPress, with quick fixes to try first, install and update notes, and a **System report** to copy when you ask for help. The report lists versions and settings. It never includes passwords, email addresses or guest details.
 
 **Create a ticket** sits under the menu on every tab. See [Support](support.md).
+
+## Next steps
+
+- New site? Follow [Getting started](getting-started.md)
+- Change the look: [Branding & styles](branding-and-styles.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

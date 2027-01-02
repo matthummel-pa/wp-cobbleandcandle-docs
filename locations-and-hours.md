@@ -1,5 +1,21 @@
 # Locations & hours
 
+**Guests see whether you are open right now, without calling to ask.** Set your week once, add holiday hours when they change, and the header, booking form and search listing follow.
+
+![Screenshot: the Locations page, with opening hours, holiday hours and directions for each house.](images/locations-page.webp)
+
+## Set up your first location
+
+1. Go to **Locations → Add location**.
+2. Type the name of the house.
+3. Fill in **Address & contact** in the right-hand panel.
+4. Fill in **Opening hours**.
+5. Choose how guests book under **Reservations & ordering**.
+6. Publish.
+7. Check the header on your site. It should show the right status for the time now.
+
+## How it works
+
 Each **location** (“house”) has its own address, phone, email, hours, booking mode and map. With more than one, guests pick a house in the header and the whole site follows: hours, phone, directions and the booking form.
 
 ## Add or edit a location
@@ -27,3 +43,25 @@ The header shows *Open · closes 11pm*, *Closing soon*, or *Closed · opens 5:30
 ## Table slots
 
 The native booking form offers times from opening until **90 minutes before closing**, every 30 minutes. Developers can change both (see [Developers](developers.md)).
+
+## Common questions
+
+### How do I close for one day?
+
+Edit the location, open **Opening hours** and add that date under **holiday hours** as closed.
+
+### We close after midnight. Does that work?
+
+Yes. Enter the real closing time, such as 01:00.
+
+### Do I need more than one location?
+
+No. One is enough. The location switcher is for places with several houses.
+
+## Next steps
+
+- Choose how guests book: [Reservations](reservations.md)
+- Link ordering and booking services: [Booking, ordering and other services](integrations.md)
+- See what Google reads: [SEO](seo.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

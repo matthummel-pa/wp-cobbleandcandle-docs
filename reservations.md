@@ -1,6 +1,22 @@
 # Reservations
 
-Each location chooses a booking mode (Locations → the house → **Booking**):
+**Guests ask for a table at any hour, and you stay in control of the floor.** Use the built-in request form, link the service you already pay for, or show a call button. Each house can work its own way.
+
+![Screenshot: a table request form with time slots, beside the opening hours.](images/table-request-form.webp)
+
+## Start taking requests
+
+1. Edit the location and open **Reservations & ordering**.
+2. Pick how guests book under **How guests book**.
+3. Paste your **Booking page link**, if you use a service.
+4. Set the **bookings email** under **Address & contact**.
+5. Save the location.
+6. Send a test request from your phone.
+7. Look for it under **Messages**.
+
+## Ways to book
+
+Each location chooses a booking mode (**Locations → the house → Reservations & ordering**):
 
 | Mode | What guests see |
 | --- | --- |
@@ -28,3 +44,25 @@ The form asks guests whether they would like the newsletter. The answer is alway
 ## Spam protection
 
 Every form has a hidden honeypot field and a per-connection limit (5 messages per 10 minutes; 3 for room bookings and event sign-ups). Fields also have length limits: name 200, email 254, phone 40 and message 4,000 characters. Longer entries are rejected instead of being saved and emailed. Behind Cloudflare, see [Developers](developers.md#client-ip-behind-a-proxy).
+
+## Common questions
+
+### Does the form confirm a table by itself?
+
+No. It sends you a request. You confirm by email or phone.
+
+### What if the email never arrives?
+
+The request is still saved under **Messages**. Run the test email at **Tools → Cobble & Candle status** to find the cause.
+
+### Can I use SevenRooms, Tock or another service?
+
+Yes. See [How guests book](integrations.md#how-guests-book).
+
+## Next steps
+
+- Set the hours that time slots come from: [Locations & hours](locations-and-hours.md)
+- Link another service: [Booking, ordering and other services](integrations.md)
+- Send requests to a CRM or spreadsheet: [Send requests to another system](webhooks.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

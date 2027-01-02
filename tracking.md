@@ -1,5 +1,11 @@
 # Click tracking
 
+**See which events, share buttons and sign-up forms get used.** The theme reports clicks to Google Tag Manager, and never includes a guest's name or email.
+
+Ready to start? Go to [Set it up in Google Tag Manager](#set-it-up-in-google-tag-manager).
+
+## How it works
+
 The theme can tell Google Tag Manager (or any tag tool) what visitors click, without loading any analytics code of its own. It does two things when someone clicks a tracked button or link:
 
 1. It adds a message to the page's `dataLayer` (the list Google Tag Manager reads): `{ event: "event_calendar_add", method: "google", event_id: "47" }`.
@@ -42,3 +48,20 @@ For form results, use a *Page View* trigger with a condition *Page URL contains*
 ## Privacy
 
 The messages carry no personal data. Check your own consent setup (for example Google consent mode) decides whether the tags that receive them run.
+
+## Common questions
+
+### Does the theme add Google Analytics for me?
+
+No. Install Google Tag Manager or Google Analytics first. The theme gives it clicks to read.
+
+### Can I track table requests?
+
+They are not in the list above. To pass each request to another tool, use a [webhook](webhooks.md).
+
+## Next steps
+
+- Get more from events: [Events & private dining](events.md)
+- Improve search details: [SEO](seo.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.

@@ -1,5 +1,9 @@
 # Send requests to another system (webhook)
 
+**Stop copying requests from your inbox into another tool.** Each new table, room or contact request can go straight to your CRM, spreadsheet or chat channel.
+
+## What a webhook does
+
 When a guest sends a table request, a private dining inquiry, a contact message or a room booking request, your site can pass it on to another tool the moment it arrives: a CRM, a spreadsheet, a booking system, a chat channel. This is called a webhook. It is off until you set it up, and it does not replace the email you already get or the **Messages** list.
 
 ## Set it up
@@ -138,3 +142,10 @@ In Node, pass the raw request body (a `Buffer` or the unparsed string), not the 
 - One address and one secret for the whole site, and every event goes to it.
 - Requests travel over HTTPS and are signed so the receiver can check them. The address must use port 443, 80 or 8080, which are the ports WordPress allows for outgoing requests. A receiver you host yourself on another port (n8n on 5678, for example) is rejected unless you add that port with the `http_allowed_safe_ports` filter, or put it behind a standard port.
 - The address is checked when you save it and again when each delivery is sent, so a host that stops resolving later is logged and retried rather than lost.
+
+## Next steps
+
+- See every hook: [Developers](developers.md)
+- Check what guests can request: [Reservations](reservations.md) and [Rooms & stays](rooms-and-stays.md)
+
+Need a hand? Check [Troubleshooting](troubleshooting.md), or open **Settings → Theme Settings → Create a ticket**.
