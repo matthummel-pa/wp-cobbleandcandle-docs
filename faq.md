@@ -60,6 +60,10 @@ Yes. Locations, menus, events, rooms and bookings live in the Cobble & Candle Co
 
 Yes. Restaurant, menu, event and room data join their schema graph. See [SEO](seo.md).
 
+### Does the theme use AI?
+
+Only if you want it to. `llms.txt`, crawler rules and the read-only assistant tools call no AI service. The staff helpers and the guest chat need WordPress 7.0 or newer and your own account with an AI provider, which bills you. See [AI helpers, guest chat and assistant requests](ai.md).
+
 ### Which caching plugins work?
 
 LiteSpeed Cache, WP Rocket and host caches. “Open now”, the chosen location and form tokens are handled so cached pages stay correct.
